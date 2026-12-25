@@ -1,0 +1,75 @@
+/* WealthNest fonts and design tokens */
+
+@font-face {
+  font-family: 'Alata';
+  src: url('../fonts/Alata-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('../fonts/InstrumentSans-Variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  /* Core palette */
+  --color-white: #FFFFFF;
+  --color-surface: #F2F8F6;
+  --color-surface-muted: #EDF7F5;
+  --color-border: #D4E2DD;
+  --color-ink: #232B38;
+  --color-muted: #464555;
+  --color-brand: #00B86B;
+  --color-brand-deep: #007A47;
+  --color-brand-bright: #38D456;
+  --color-accent: #FF9500;
+  --color-danger: #BA1A1A;
+  --color-negative: #E11D48;
+  --color-info: #00B2FF;
+  --color-positive-amount: #34C759;
+  --color-accent-container: #FFF4E5;
+  --color-danger-container: #FCE2E2;
+
+  /* Semantic roles */
+  --surface: var(--color-surface);
+  --surface-container-lowest: var(--color-white);
+  --surface-container-low: var(--color-surface);
+  --surface-container: var(--color-border);
+  --primary: var(--color-brand);
+  --on-primary: var(--color-white);
+  --primary-container: #CCFBF1;
+  --on-primary-container: #B45309;
+  --secondary: var(--color-brand-deep);
+  --sage: var(--color-brand-bright);
+  --sage-green: var(--color-brand-bright);
+  --amber: var(--color-accent);
+  --warm-amber: var(--color-accent);
+  --terracotta: var(--color-accent);
+  --positive: var(--color-brand-bright);
+  --success: var(--color-brand-deep);
+  --success-container: #BFFFDA;
+  --on-success-container: var(--color-brand-deep);
+  --cyan: var(--color-brand-bright);
+  --cyan-text: #B45309;
+  --tertiary: #B45309;
+  --tertiary-container: var(--color-accent-container);
+  --on-tertiary-container: #B45309;
+  --warning: var(--color-accent);
+  --warning-container: var(--color-accent-container);
+  --on-warning-container: var(--color-ink);
+  --error: var(--color-danger);
+  --error-container: var(--color-danger-container);
+  --on-surface: var(--color-ink);
+  --on-surface-variant: var(--color-muted);
+  --outline-variant: var(--color-border);
+
+  /* Typography scale */
+  --font-ui: 'Instrument Sans', Arial, sans-serif;
+  --font-display: 'Alata', 'Instrument Sans', sans-serif;
+  --font-financial: 'Alata', 'Instrument Sans', sans-serif;
+}
