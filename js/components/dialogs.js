@@ -1,5 +1,5 @@
 import { esc } from '../formatters.js?v=1';
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 
 const $ = selector => document.querySelector(selector);
 

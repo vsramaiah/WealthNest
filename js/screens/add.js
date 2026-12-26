@@ -1,5 +1,5 @@
 import { esc } from '../formatters.js?v=1';
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 
 export function renderAdd({ addCategoryOrder, categoryData, categoryVisuals, groups = ['Market', 'Fixed Income', 'Real Assets', 'Insurance'], colors = ['#00B86B', '#0284C7', '#4F46E5', '#FF9500'] }) {
   const addCategories = addCategoryOrder

@@ -1,5 +1,5 @@
 import { esc, dateText, today } from '../formatters.js?v=1';
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 
 export function renderHome({
   data,
@@ -19,14 +19,6 @@ export function renderHome({
   const positiveTotal = gs.reduce((sum, g) => sum + Math.max(0, g.value), 0);
 
   return `<div class="home-screen">
-    <div class="home-greeting">
-      <div class="home-greeting-title">
-        <h1>Hi, ${esc(data.name)}</h1>
-        <button class="home-edit" data-action="name" aria-label="Edit display name">${icon('edit')}</button>
-      </div>
-      <p>Your private wealth overview.</p>
-    </div>
-
     <section class="card hero home-hero">
       <div class="row">
         <span>PORTFOLIO VALUE</span>

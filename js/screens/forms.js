@@ -1,5 +1,5 @@
 import { esc, parseMoney, today, identifierHash } from '../formatters.js?v=1';
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 import { sumEntries, calculateBasket } from '../calculations.js?v=17';
 import { entryFields, renderFields } from '../category-fields.js?v=7';
 

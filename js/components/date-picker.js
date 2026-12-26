@@ -1,4 +1,4 @@
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 import { today } from '../formatters.js?v=1';
 
 let activeDateInput = null;

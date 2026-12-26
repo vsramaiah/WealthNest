@@ -1,5 +1,5 @@
 import { esc, dateText, identifierHash } from '../formatters.js?v=1';
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 import { sumEntries } from '../calculations.js?v=17';
 
 export function renderCategoryDetail({data,detailCategory,detailFund,detailStockTicker,holdingsSort='az',badge,money,mutualFundIdentity,mutualFundPosition,mutualFundRealizedProfits,mutualFundNetSaleAmount,stockBreakdown,stockBreakdownView,stockTickerTransactions,bankAccountDetail,yearlyContributionView,displayTransactionType}){

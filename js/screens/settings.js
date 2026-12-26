@@ -1,5 +1,5 @@
 import { esc, dateText, today } from '../formatters.js?v=1';
-import { ascendingLedger, icon } from '../icons.js?v=115';
+import { ascendingLedger, icon } from '../icons.js?v=119';
 
 export function renderSettings({
   data,
@@ -8,6 +8,7 @@ export function renderSettings({
   editingReminderId,
   backupDirectory,
   backupStatusKey,
+  backupDue,
   supportsBackupFolder,
   money,
 }) {
@@ -170,10 +171,10 @@ export function renderSettings({
   }
 
   return `<button class="settings-navigation-card" data-settings-page="reminders"><span class="settings-navigation-icon">${icon('tune')}</span><span class="settings-navigation-copy"><strong>Reminders</strong><small>Show upcoming dates in the app</small></span>${icon('chevron_right')}</button>
-    <button class="settings-navigation-card" data-settings-page="backup"><span class="settings-navigation-icon">${icon('cloud_sync')}</span><span class="settings-navigation-copy"><strong>Device Backup</strong><small>Backup &amp; restore local JSON data</small></span>${icon('chevron_right')}</button>
+    <button class="settings-navigation-card" data-settings-page="backup"><span class="settings-navigation-icon">${icon('cloud_sync')}</span><span class="settings-navigation-copy"><strong>Device Backup</strong><small>Backup &amp; restore local JSON data</small></span>${backupDue ? '<span class="settings-backup-dot" aria-label="Backup recommended" title="Backup recommended"></span>' : ''}${icon('chevron_right')}</button>
     <button class="settings-navigation-card" data-settings-page="csv"><span class="settings-navigation-icon">${icon('table_view')}</span><span class="settings-navigation-copy"><strong>Export CSV</strong><small>Filter transactions and choose a date range</small></span>${icon('chevron_right')}</button>
-    <section class="settings-card">${header('lock', 'Security')}<div class="settings-card-body"><div class="settings-row"><div class="settings-row-copy"><strong>App Lock</strong><span>Requires a saved PIN</span></div><input class="settings-toggle" type="checkbox" data-setting="lock" aria-label="App Lock" ${data.settings.lock ? 'checked' : ''}></div></div></section>
-    <section class="settings-card">${header('info', 'About')}<div class="settings-card-body"><div class="settings-about-brand"><span class="settings-brand-mark">${ascendingLedger}</span><div><strong>WealthNest</strong><p>A private offline personal investment tracker for manual holdings, accounts, and due dates.</p></div></div><div class="settings-row settings-about-row">${rowIcon('download')}<div class="settings-row-copy"><strong>Install WealthNest</strong><span>Add this app to this device for quick access.</span></div><button class="settings-install" data-action="install-app">Install App</button></div><div class="settings-row settings-about-row settings-version-row">${rowIcon('smartphone')}<div class="settings-row-copy"><strong>App Version</strong><span>Current installed build for this device.</span></div><span class="settings-version">v1.0.0</span></div></div></section>
+    <section class="settings-card">${header('lock', 'Security')}<div class="settings-card-body"><div class="settings-row"><div class="settings-row-copy"><strong>App Lock</strong><span>Enable a 4-digit PIN for an additional layer of on-device access protection. Does not encrypt stored data or backups.</span></div><input class="settings-toggle" type="checkbox" data-setting="lock" aria-label="App Lock" ${data.settings.lock ? 'checked' : ''}></div></div></section>
+    <section class="settings-card">${header('info', 'About')}<div class="settings-card-body"><div class="settings-about-brand"><span class="settings-brand-mark">${ascendingLedger}</span><div><strong>WealthNest</strong><p>A private offline personal investment tracker for manual holdings, accounts, and due dates.</p></div></div><div class="settings-row settings-about-row">${rowIcon('install_app')}<div class="settings-row-copy"><strong>Install WealthNest</strong><span>Add this app to this device for quick access.</span></div><button class="settings-install" data-action="install-app">Install App</button></div><div class="settings-row settings-about-row settings-version-row">${rowIcon('smartphone')}<div class="settings-row-copy"><strong>App Version</strong><span>Current installed build for this device.</span></div><span class="settings-version">v1.0.0</span></div></div></section>
     <section class="settings-card">${header('admin_panel_settings', 'Data & Privacy')}<div class="settings-card-body"><div class="settings-row settings-about-row">${rowIcon('delete_forever')}<div class="settings-row-copy"><strong>Clear Local Data</strong><span>Remove WealthNest data stored on this device. This cannot be undone.</span></div><button class="settings-clear" data-action="clear-local-data">Clear</button></div></div></section>
     <section class="settings-local-banner"><span>${icon('verified_user')}</span><strong>Data stored locally</strong></section>
     <div class="settings-footer-pill">Built with ${icon('favorite')} by <strong>VISIRA</strong></div>`;

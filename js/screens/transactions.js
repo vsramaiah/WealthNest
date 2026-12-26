@@ -1,5 +1,5 @@
 import { esc, detailDate, today, identifierHash } from '../formatters.js?v=1';
-import { icon } from '../icons.js?v=115';
+import { icon } from '../icons.js?v=119';
 import { sumEntries } from '../calculations.js?v=17';
 
 export function renderTransactions({
