@@ -60,7 +60,7 @@ export function welcome() {
         ${icon('info')}
         <p>Clearing your browser data erases WealthNest. Export a backup regularly to keep your records safe.</p>
       </aside>
-      <p class="welcome-footer">v1.0.0 · Built by <strong>VISIRA</strong></p>
+      <p class="welcome-footer">v2.1.0 · Built by <strong>VISIRA</strong></p>
     </div>
   </section>`;
 }

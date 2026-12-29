@@ -14,9 +14,9 @@ import { supportsBackupFolder, getBackupFolder, saveBackupFolder, forgetBackupFo
 import { esc, formatCurrency, parseMoney, dateText, today, backupTimestamp, identifierHash } from './formatters.js?v=1';
 import { isDatePickerOpen, closeDatePicker, openDatePicker, openMonthPicker } from './components/date-picker.js?v=3';
 import { showUndoToast, clearUndoToasts, undoDelete, closeAppDialog, showAppMessage, showAppConfirm, closeNameDialog, showNameDialog, showLockSetupDialog } from './components/dialogs.js?v=1';
-import { welcome } from './screens/welcome.js?v=7';
+import { welcome } from './screens/welcome.js?v=8';
 import { renderHome } from './screens/home.js?v=4';
-import { renderSettings } from './screens/settings.js?v=7';
+import { renderSettings } from './screens/settings.js?v=10';
 import { renderTransactions, renderTransactionDetail } from './screens/transactions.js?v=4';
 import { renderPortfolio, renderCalendar } from './screens/portfolio.js?v=1';
 import { renderAdd } from './screens/add.js?v=2';
